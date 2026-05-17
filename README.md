@@ -72,7 +72,7 @@ tests/
   test_pipeline.py
 docs/
 Dockerfile
-docker-compose.yml
+podman-compose.yml
 ```
 
 ---
